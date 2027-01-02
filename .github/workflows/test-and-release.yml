@@ -58,7 +58,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
     steps:
-      - uses: ioBroker/testing-action-adapter@470171e892446829e39bac4d5694c90307830d00 # v1
+      - uses: ioBroker/testing-action-adapter@afd89d4e3c4012b5c076365cda2491b006676d8b # v1
         with:
           node-version: ${{ matrix.node-version }}
           os: ${{ matrix.os }}
